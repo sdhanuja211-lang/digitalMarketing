@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Service Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./service.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"
+        integrity="sha512-A7AYk1fGKX6S2SsHywmPkrnzTZHrgiVT7GcQkLGDe2ev0aWb8zejytzS8wjo7PGEXKqJOrjQ4oORtnimIRZBtw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+        integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <div class="header">
+
+        <div class="headerimg">
+            <img src="stackly_logo_transparent.png" alt="logo">
+        </div>
+
+        <nav class="desktop-nav">
+            <ul>
+                 <li style="list-style:none; position:relative;">
+                    <!-- Main Home link -->
+                    <a href="./Home.html">HOME</a>
+
+                    <!-- Dropdown toggle -->
+                    <span id="arrow2" onclick="toggleMenu(event)" style="cursor:pointer; margin-left:5px;">
+                        <!-- Simple down arrow SVG -->
+                        <svg width="12" height="12" viewBox="0 0 24 24">
+                            <path d="M7 10l5 5 5-5H7z" fill="currentColor" />
+                        </svg>
+                    </span>
+
+                    <!-- Submenu -->
+                    <ul id="menu2" hidden
+                        style="position:absolute; top:100%; left:0; background:#fff; border:1px solid #ccc; padding:5px 10px; margin:0; width: 100px; display: none; flex-direction: column; gap: 10px;">
+                        <li><a href="./Home.html">Home 1</a></li>
+                        <li><a href="./home2.html">Home 2</a></li>
+                    </ul>
+                </li>
+                <li><a href="./about.html">ABOUT </a></li>
+                <li><a href="./service.html">SERVICE </a></li>
+                <li><a href="./dashboard.html">DASHBOARD </a></li>
+                <li><a href="./contact.html">CONTACT </a></li>
+            </ul>
+        </nav>
+
+        <div class="headerbutton">
+            <button><a href="./error.html">GET A QUOTE</a></button>
+            <svg viewBox="0 0 512 512">
+                <path
+                    d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z" />
+            </svg>
+        </div>
+
+        <!-- Hamburger -->
+        <div class="menu-toggle">
+
+            <svg class="menu-icon" viewBox="0 0 640 640">
+                <path d="M96 160h448M96 320h448M96 480h448" stroke="white" stroke-width="60" stroke-linecap="round" />
+            </svg>
+
+            <svg class="close-icon" viewBox="0 0 384 512">
+                <path
+                    d="M55.1 73.1 73.1 55.1 192 174l118.9-118.9 18 18L210 192l118.9 118.9-18 18L192 210 73.1 328.9l-18-18L174 192 55.1 73.1z" />
+            </svg>
+
+        </div>
+
+    </div>
+
+    <!-- ================= MOBILE ASIDE ================= -->
+
+    <aside>
+        <nav>
+            <ul>
+                <li style="list-style:none; position:relative;">
+                    <!-- Main Home link -->
+                    <a href="./Home.html">HOME</a>
+
+                    <!-- Dropdown toggle -->
+                    <span id="arrow" onclick="toggleMenu(event)" style="cursor:pointer; margin-left:5px;">
+                        <!-- Simple down arrow SVG -->
+                        <svg width="12" height="12" viewBox="0 0 24 24">
+                            <path d="M7 10l5 5 5-5H7z" fill="white" />
+                        </svg>
+                    </span>
+
+                    <!-- Submenu -->
+                    <ul id="menu" hidden
+                        style="position:absolute; top:100%; left:0; background-color: #ffffff; border:1px solid #ccc; padding:5px 10px; margin:0; width: 100px; display: none;">
+                        <li><a style="color: black;" href="./Home.html">Home 1</a></li>
+                        <li><a style="color: black;" href="./home2.html">Home 2</a></li>
+                    </ul>
+                </li>
+                <!-- <li><a href="./index.html">HOME </a></li> -->
+                <li><a href="./about.html">ABOUT </a></li>
+                <li><a href="./service.html">SERVICE </a></li>
+                <li><a href="./dashboard.html">DASHBOARD </a></li>
+                <li><a href="./contact.html">CONTACT </a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- ================= HERO SECTION ================= -->
+
+
+
+
+
+
+
+    <section class="hero">
+        <div data-aos="flip-right" class="container hero-wrapper">
+            <div class="hero-left">
+                <h1>We Build Powerful Digital Marketing Strategies</h1>
+                <p>
+                    We help brands grow online with data-driven campaigns,
+                    creative content and high-converting marketing systems.
+                </p>
+
+                <!-- <div class="hero-buttons">
+                    <button class="btn-primary">Get Started</button>
+                    <button class="btn-outline">Our Services</button>
+                    </div> -->
+
+
+                <div class="hero-buttons">
+                    <a href="error.html" class="btn-primary">Get Started</a>
+                    <a href="error.html" class="btn-outline">Our Services</a>
+                </div>
+
+            </div>
+
+            <div class="hero-right">
+                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=900" alt="Digital Marketing">
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section class="digital-service">
+        <div class="container">
+            <div data-aos="fade-up" class="service-wrapper">
+
+                <div class="service-left">
+                    <span class="tag">Our Core Service</span>
+                    <h2>Digital Marketing Solutions That Drive Real Growth</h2>
+                    <p>
+                        We create data-driven marketing strategies that increase brand
+                        visibility, generate quality leads, and maximize ROI across
+                        all digital channels.
+                    </p>
+
+                    <ul class="service-points">
+                        <li>Search Engine Optimization (SEO)</li>
+                        <li>Social Media Marketing</li>
+                        <li>Performance & PPC Campaigns</li>
+                        <li>Content & Brand Strategy</li>
+                    </ul>
+
+                    <a href="error.html" class="service-btn">Explore More</a>
+                </div>
+
+                <div class="service-right">
+                    <div class="card">
+
+                        <h3>Analytics Driven</h3>
+                        <p>Campaigns built using data insights and performance tracking.</p>
+                    </div>
+
+                    <div class="card">
+
+                        <h3>High Conversions</h3>
+                        <p>Optimized funnels designed to increase leads and sales.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <footer data-aos="fade-up" class="footer-section">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <!-- Company Info -->
+                <div class="footer-col">
+                    <div class="foot-image">
+                        <a href="service.html">
+                            <img src="./photo/red.jpeg" alt="">
+                        </a>
+                    </div>
+
+                    <p>
+                        We deliver performance-driven digital marketing strategies
+                        that help brands grow, scale and dominate their industry.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./about.html">About Us</a></li>
+                        <li><a href="./service.html">Services</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="footer-col">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="service.html">SEO Optimization</a></li>
+                        <li><a href="service.html">Social Media Marketing</a></li>
+                        <li><a href="service.html">Performance Marketing</a></li>
+                        <li><a href="service.html">Content Strategy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <p>📍 Salem, India</p>
+                    <p>📞 +91 987654329</p>
+                    <p>✉ Stackly@digitalgrowth.com</p>
+                </div>
+
+            </div>
+
+            <!-- Google Map -->
+            <div class="footer-map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3907.1616098770783!2d78.17140487481913!3d11.682956588526354!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3babefef7fd970bb%3A0xe11aef1a71994f9!2sStackly!5e0!3m2!1sen!2sin!4v1770871595262!5m2!1sen!2sin"
+                    style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="footer-bottom">
+                <p>© 2026 DigitalGrowth. All Rights Reserved.</p>
+            </div>
+
+        </div>
+
+    </footer>
+    <script>
+        const arrow = document.getElementById("arrow")
+        const menu = document.getElementById("menu")
+        arrow.addEventListener("click", () => {
+            if (menu.style.display === "block") {
+
+                menu.style.display = "none"
+            } else {
+                menu.style.display = "block"
+
+            }
+        })
+        const arrow2 = document.getElementById("arrow2")
+        const menu2 = document.getElementById("menu2")
+        arrow2.addEventListener("click", () => {
+            if (menu2.style.display === "flex") {
+
+                menu2.style.display = "none"
+            } else {
+                menu2.style.display = "flex"
+
+            }
+        })
+    </script>
+    <script src="./script.js"></script>
+    <script src="./script1.js"></script>
+
+</body>
+
+</html>

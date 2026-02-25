@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./about.css">
+
+
+
+
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"
+        integrity="sha512-A7AYk1fGKX6S2SsHywmPkrnzTZHrgiVT7GcQkLGDe2ev0aWb8zejytzS8wjo7PGEXKqJOrjQ4oORtnimIRZBtw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+        integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="header">
+        <div class="headerimg">
+            <img src="./stackly_logo_transparent.png" alt="">
+        </div>
+        <nav>
+            <ul>
+                       <li style="list-style:none; position:relative;">
+  <!-- Main Home link -->
+  <a href="./Home.html">HOME</a>
+
+  <!-- Dropdown toggle -->
+  <span onclick="toggleMenu(event)" style="cursor:pointer; margin-left:5px;">
+    <!-- Simple down arrow SVG -->
+    <svg width="12" height="12" viewBox="0 0 24 24">
+      <path d="M7 10l5 5 5-5H7z" fill="currentColor"/>
+    </svg>
+  </span>
+
+  <!-- Submenu -->
+  <ul id="menu" hidden style="position:absolute; top:100%; left:0; background:#fff; border:1px solid #ccc; padding:5px 10px; margin:0; width: 100px;">
+    <li><a href="./Home.html">Home 1</a></li>
+    <li><a href="./home2.html">Home 2</a></li>
+  </ul>
+</li>
+                <li><a href="./about.html">ABOUT </a></li>
+                <li><a href="./service.html">SERVICE </a></li>
+                <li><a href="./dashboard.html">DASHBOARD </a></li>
+                <li><a href="./contact.html">CONTACT </a></li>
+            </ul>
+        </nav>
+
+        <div class="menu-toggle">
+            <!-- Hamburger Icon -->
+            <svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                <path d="M96 160h448M96 320h448M96 480h448" stroke="white" stroke-width="60" stroke-linecap="round" />
+            </svg>
+
+            <!-- Close Icon -->
+            <svg class="close-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                <path
+                    d="M55.1 73.1 73.1 55.1 192 174l118.9-118.9 18 18L210 192l118.9 118.9-18 18L192 210 73.1 328.9l-18-18L174 192 55.1 73.1z" />
+            </svg>
+        </div>
+
+        <div class="headerbutton">
+            <button><a href="./error.html">GET A QUOTE</a></button>
+            <svg xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                <path
+                    d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z" />
+            </svg>
+        </div>
+    </div>
+
+
+
+    <aside>
+        <nav class="navbar">
+              <ul>
+                <li style="list-style:none; position:relative;">
+                    <!-- Main Home link -->
+                    <a href="./Home.html">HOME</a>
+
+                    <!-- Dropdown toggle -->
+                    <span onclick="toggleMenu(event)" style="cursor:pointer; margin-left:5px;">
+                        <!-- Simple down arrow SVG -->
+                        <svg width="12" height="12" viewBox="0 0 24 24">
+                            <path d="M7 10l5 5 5-5H7z" fill="currentColor" />
+                        </svg>
+                    </span>
+
+                    <!-- Submenu -->
+                    <ul id="menu" hidden
+                        style="position:absolute; top:100%; left:0; background:#fff; border:1px solid #ccc; padding:5px 10px; margin:0; width: 100px;">
+                        <li><a href="./Home.html">Home 1</a></li>
+                        <li><a href="./home2.html">Home 2</a></li>
+                    </ul>
+                </li>
+                <!-- <li><a href="./Home.html">HOME </a></li> -->
+                <li><a href="./about.html">ABOUT </a></li>
+                <li><a href="./service.html">SERVICE </a></li>
+                <li><a href="./dashboard.html">DASHBOARD </a></li>
+                <li><a href="./contact.html">CONTACT </a></li>
+            </ul>
+        </nav>
+        <div class="headerbutton2">
+            <button><a href="./error.html">GET A QUOTE</a></button>
+            <svg xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                <path
+                    d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z" />
+            </svg>
+        </div>
+    </aside>
+
+
+    <div data-aos="fade-up" class="section1">
+        <img src="./about1_compressed.webp" alt="">
+        <div class="overlay"></div>
+
+        <div data-aos="fade-up" class="section1text">
+            <h1>ABOUT US</h1>
+            <h2>Home - About Us</h2>
+        </div>
+    </div>
+
+    <section class="team-section">
+        <div data-aos="fade-up" class="container">
+
+            <p class="subtitle">OUR PROFESSIONAL</p>
+            <h2 class="title">Meet Our Digital Marketing Experts</h2>
+
+            <div class="team-wrapper">
+
+                <div data-aos="fade-up" class="team-card">
+                    <div class="team-img">
+                        <img src="./photo/person1.webp" alt="">
+                    </div>
+                    <div data-aos="fade-up" class="team-content">
+                        <h3>Sarah Johnson</h3>
+                        <span>SEO Specialist</span>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up" class="team-card">
+                    <div class="team-img">
+                        <img src="./photo/person2.jpg" alt="">
+                    </div>
+                    <div class="team-content">
+                        <h3>David Williams</h3>
+                        <span>Social Media Strategist</span>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up" class="team-card">
+                    <div class="team-img">
+                        <img src="./photo/person3.jpg" alt="">
+                    </div>
+                    <div data-aos="fade-up" class="team-content">
+                        <h3>Emma Brown</h3>
+                        <span>Content Marketing Lead</span>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div data-aos="fade-up" class="team-img">
+                        <img src="./photo/person4.jpg" alt="">
+                    </div>
+                    <div data-aos="fade-up"  class="team-content">
+                        <h3>Michael Lee</h3>
+                        <span>PPC Campaign Manager</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <div data-aos="fade-up" class="section3">
+
+        <div   class="box1">
+            <h1>Satisfied Clients</h1>
+            <div class="box2">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 448 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                    <path
+                        d="M448 161l0-21.3-28.5-8.8-2.2-10.4 20.1-20.7-10.4-19.4-29 7.5-7.2-7.5 7.5-28.2-19.1-11.6-21.3 21-10.7-3.2-7-26.4-22.6 0-6.2 26.4-12.1 3.2-19.7-21-19.4 11 8.1 27.7-8.1 8.4-28.5-7.5-11 19.1 20.7 21-2.9 10.4-28.5 7.8-.3 21.7 28.8 7.5 2.4 12.1-20.1 19.9 10.4 18.5 29.6-7.5 7.2 8.6-8.1 26.9 19.9 11.6 19.4-20.4 11.6 2.9 6.7 28.5 22.6 .3 6.7-28.8 11.6-3.5 20.7 21.6 20.4-12.1-8.8-28 7.8-8.1 28.8 8.8 10.3-20.1-20.9-18.8 2.2-12.1 29.1-7zM328.8 92.6a56.8 56.8 0 1 1 0 113.6 56.8 56.8 0 1 1 0-113.6zm72.3 130l46.9 14.5 0 39.9-55.1 13.4-4.1 22.7 38.9 35.3-19.2 37.9-54-16.7-14.6 15.2 16.7 52.5-38.3 22.7-38.9-40.5-21.7 6.6-12.6 54-42.4-.5-12.6-53.6-21.7-5.6-36.4 38.4-37.4-21.7 15.2-50.5-13.7-16.1-55.5 14.1-19.7-34.8 37.9-37.4-4.8-22.8-54-14.1 .5-40.9 53.5-14.7 5.7-19.7-38.9-39.4 20.7-35.8 53.6 14.1 15.2-15.7-15.2-52 36.4-20.7 36.8 39.4 22.7-6.1 11.6-52 42.4 0 11.6 45.9-22.6-5.9-6.3-1.7-3.3 5.7-11 19.1-3.3 5.6 4.6 4.6 17.2 17.4-.3 1-23.8 6.5-6.2 1.7c0 3.2-.1 9.6-.3 19.3-47.5 10.4-83.3 52.8-83.3 103.5 0 58.3 47.3 105.7 105.7 105.7 50.5 0 92.7-35.4 103.2-82.8 9.9 .1 16.6 .2 20.1 .3l1.6-6.7 5.6-24 1.9-.6 17.1 17.8 4.7 4.9 5.8-3.4 20.4-12.1 5.8-3.5-2-6.5-6.8-21.2z" />
+                </svg>
+                <div class="content">
+                    <h2>350+</h2>
+                    <p>Trusted By Startups, SMEs & Enterprise Brands Across Multiple Industries.</p>
+                </div>
+            </div>
+        </div>
+
+        <div  class="box1">
+            <h1>Recognitions</h1>
+            <div class="box2">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 448 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                    <path
+                        d="M245.9-25.9c-13.4-8.2-30.3-8.2-43.7 0-24.4 14.9-39.5 18.9-68.1 18.3-15.7-.4-30.3 8.1-37.9 21.9-13.7 25.1-24.8 36.2-49.9 49.9-13.8 7.5-22.2 22.2-21.9 37.9 .7 28.6-3.4 43.7-18.3 68.1-8.2 13.4-8.2 30.3 0 43.7 14.9 24.4 18.9 39.5 18.3 68.1-.4 15.7 8.1 30.3 21.9 37.9 22.1 12.1 33.3 22.1 45.1 41.5L42.7 458.5c-5.9 11.9-1.1 26.3 10.7 32.2l86 43c11.5 5.7 25.5 1.4 31.7-9.8l52.8-95.1 52.8 95.1c6.2 11.2 20.2 15.6 31.7 9.8l86-43c11.9-5.9 16.7-20.3 10.7-32.2l-48.6-97.2c11.7-19.4 23-29.4 45.1-41.5 13.8-7.5 22.2-22.2 21.9-37.9-.7-28.6 3.4-43.7 18.3-68.1 8.2-13.4 8.2-30.3 0-43.7-14.9-24.4-18.9-39.5-18.3-68.1 .4-15.7-8.1-30.3-21.9-37.9-25.1-13.7-36.2-24.8-49.9-49.9-7.5-13.8-22.2-22.2-37.9-21.9-28.6 .7-43.7-3.4-68.1-18.3zM224 96a96 96 0 1 1 0 192 96 96 0 1 1 0-192z" />
+                </svg>
+                <div class="content">
+                    <h2>85+</h2>
+                    <p>Honored For Excellence In Performance Marketing & Brand Strategy.</p>
+                </div>
+            </div>
+        </div>
+
+        <div  class="box1">
+            <h1>Campaign Created</h1>
+            <div class="box2">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                    <path
+                        d="M448 256a192 192 0 1 0 -384 0 192 192 0 1 0 384 0zM0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0zm256 80a80 80 0 1 0 0-160 80 80 0 1 0 0 160zm0-224a144 144 0 1 1 0 288 144 144 0 1 1 0-288zM224 256a32 32 0 1 1 64 0 32 32 0 1 1 -64 0z" />
+                </svg>
+
+                <div class="content">
+                    <h2>600+</h2>
+                    <p>Data-Driven Marketing Plans Designed To Increase Leads & Revenue.</p>
+                </div>
+            </div>
+        </div>
+
+        <div  class="box1">
+            <h1>Active Brand Partnership</h1>
+            <div class="box2">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 576 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                    <path
+                        d="M268.9 85.2L152.3 214.8c-4.6 5.1-4.4 13 .5 17.9 30.5 30.5 80 30.5 110.5 0l31.8-31.8c4.2-4.2 9.5-6.5 14.9-6.9 6.8-.6 13.8 1.7 19 6.9L505.6 376 576 320 576 32 464 96 440.2 80.1C424.4 69.6 405.9 64 386.9 64l-70.4 0c-1.1 0-2.3 0-3.4 .1-16.9 .9-32.8 8.5-44.2 21.1zM116.6 182.7L223.4 64 183.8 64c-25.5 0-49.9 10.1-67.9 28.1L112 96 0 32 0 320 156.4 450.3c23 19.2 52 29.7 81.9 29.7l15.7 0-7-7c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l41 41 9 0c19.1 0 37.8-4.3 54.8-12.3L359 441c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l32 32 17.5-17.5c8.9-8.9 11.5-21.8 7.6-33.1l-137.9-136.8-14.9 14.9c-49.3 49.3-129.1 49.3-178.4 0-23-23-23.9-59.9-2.2-84z" />
+                </svg>
+                <div class="content">
+                    <h2>17+</h2>
+                    <p>Impressions Generated Through Marketing Strategies.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <section class="section-marketing">
+        <div class="section-title">
+            <h2>Growth-Driven Digital Marketing Solutions</h2>
+            <p>We help brands scale faster with innovative and measurable marketing strategies.</p>
+        </div>
+        <div class="container">
+
+            <!-- Left Big Card -->
+            <div class="left-card">
+                <img src="./photo/image -dm.jpg" alt="Digital Marketing">
+                <div class="left-content">
+                    <h3>Performance Marketing Experts</h3>
+                    <p>We create data-driven campaigns that increase traffic, leads and revenue growth.</p>
+                </div>
+            </div>
+
+            <!-- Right Cards -->
+            <div class="right-cards">
+
+                <div class="service-card">
+                    <div class="circle-img">
+                        <img src="./photo/1.jpg" alt="">
+                    </div>
+                    <div class="service-content">
+                        <span>01</span>
+                        <h4>SEO Optimization</h4>
+                        <p>Improve search rankings and drive organic traffic with strategic SEO solutions.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="circle-img">
+                        <img src="./photo/2.jpg" alt="">
+                    </div>
+                    <div class="service-content">
+                        <span>02</span>
+                        <h4>Social Media Marketing</h4>
+                        <p>Engage your audience and build brand authority across social platforms.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="circle-img">
+                        <img src="./photo/3.jpg" alt="">
+                    </div>
+                    <div class="service-content">
+                        <span>03</span>
+                        <h4>Paid Advertising</h4>
+                        <p>High-converting Google & Meta ad campaigns designed for maximum ROI.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="circle-img">
+                        <img src="./photo/4.jpg" alt="">
+                    </div>
+                    <div class="service-content">
+                        <span>04</span>
+                        <h4>Content & Branding</h4>
+                        <p>Creative storytelling strategies that build trust and drive conversions.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <section data-aos="fade-up" class="timeline-section">
+        <div class="container">
+
+            <h2 class="title">We Follow 4 Steps to Grow your Business</h2>
+
+            <div class="timeline">
+
+                <!-- Horizontal Line -->
+                <div class="timeline-line"></div>
+
+                <!-- STEP 1 -->
+                <div class="timeline-item">
+                    <div class="step-badge">Step 01</div>
+                    <div class="dot"></div>
+
+                    <div class="content">
+                        <div class="icon">
+                            <!-- SVG -->
+                            <svg viewBox="0 0 24 24" width="60" height="60" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                            </svg>
+                        </div>
+                        <h3>Impact Retreat</h3>
+                        <p>Duise purposes in futures work have broad powers auto</p>
+                    </div>
+                </div>
+
+                <!-- STEP 2 -->
+                <div class="timeline-item">
+                    <div class="step-badge">Step 02</div>
+                    <div class="dot"></div>
+
+                    <div class="content">
+                        <div class="icon">
+                            <svg viewBox="0 0 24 24" width="60" height="60" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="4" y="4" width="16" height="16" />
+                            </svg>
+                        </div>
+                        <h3>Day-long Retreat</h3>
+                        <p>Duise purposes in futures work have broad powers auto</p>
+                    </div>
+                </div>
+
+                <!-- STEP 3 -->
+                <div class="timeline-item">
+                    <div class="step-badge">Step 03</div>
+                    <div class="dot"></div>
+
+                    <div class="content">
+                        <div class="icon">
+                            <svg viewBox="0 0 24 24" width="60" height="60" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polygon points="12 2 22 20 2 20" />
+                            </svg>
+                        </div>
+                        <h3>Coaching Session</h3>
+                        <p>Duise purposes in futures work have broad powers auto</p>
+                    </div>
+                </div>
+
+                <!-- STEP 4 -->
+                <div class="timeline-item">
+                    <div class="step-badge">Step 04</div>
+                    <div class="dot"></div>
+
+                    <div class="content">
+                        <div class="icon">
+                            <svg viewBox="0 0 24 24" width="60" height="60" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M2 12h20" />
+                            </svg>
+                        </div>
+                        <h3>Retreat Service</h3>
+                        <p>Duise purposes in futures work have broad powers auto</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <footer data-aos="fade-up" class="footer-section">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <!-- Company Info -->
+                <div class="footer-col">
+                    <div class="foot-image">
+                        <a href="about.html">
+                            <img src="./photo/red.jpeg" alt="">
+                        </a>
+                    </div>
+
+                    <p>
+                        We deliver performance-driven digital marketing strategies
+                        that help brands grow, scale and dominate their industry.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./about.html">About Us</a></li>
+                        <li><a href="./service.html">Services</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="footer-col">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="about.html">SEO Optimization</a></li>
+                        <li><a href="about.html">Social Media Marketing</a></li>
+                        <li><a href="about.html">Performance Marketing</a></li>
+                        <li><a href="about.html">Content Strategy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <p>📍 Salem, India</p>
+                    <p>📞 +91 987654329</p>
+                    <p>✉ Stackly@digitalgrowth.com</p>
+                </div>
+
+            </div>
+
+            <!-- Google Map -->
+            <div class="footer-map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3907.1616098770783!2d78.17140487481913!3d11.682956588526354!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3babefef7fd970bb%3A0xe11aef1a71994f9!2sStackly!5e0!3m2!1sen!2sin!4v1770871595262!5m2!1sen!2sin"
+                    style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="footer-bottom">
+                <p>© 2026 DigitalGrowth. All Rights Reserved.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+
+
+
+
+    <script src="./script.js"></script>
+      <script src="./script1.js"></script>
+
+</body>
+
+</html>
